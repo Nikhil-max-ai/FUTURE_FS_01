@@ -1,0 +1,149 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikhil Kumar | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;font-family:Poppins,sans-serif}
+body{background:#080b16;color:white}
+header{padding:20px 8%;display:flex;justify-content:space-between;position:sticky;top:0;background:#080b16;z-index:10}
+.logo{font-size:26px;color:#a78bfa;font-weight:800}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#a78bfa}
+section{padding:85px 10%}
+h2.title{text-align:center;font-size:38px;margin-bottom:40px}
+.title span,h1 span{color:#a78bfa}
+.home{min-height:85vh;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.home h1{font-size:55px}
+.home h3{font-size:25px}
+.home p,.about p,.card p,.education p{color:#aaa;line-height:1.8;margin:18px 0}
+.photo{width:260px;height:260px;border-radius:50%;background:linear-gradient(135deg,#8b5cf6,#06b6d4);display:grid;place-items:center;font-size:75px;font-weight:800;box-shadow:0 0 50px #8b5cf655;flex-shrink:0}
+.btn{display:inline-block;background:#8b5cf6;color:white;padding:12px 25px;border-radius:30px;text-decoration:none;margin-top:12px}
+.btn:hover{background:#6d28d9}
+.about,.projects,.contact{background:#0e1221}
+.about{text-align:center}
+.about p{max-width:750px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#11182b;padding:25px;border-radius:12px;border:1px solid #252c40;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#a78bfa}
+.card h3{color:#c4b5fd}
+.card p{font-size:14px}
+.education .card{max-width:700px;margin:auto}
+.contact{text-align:center}
+.contact p{color:#aaa;margin:20px}
+footer{text-align:center;padding:22px;color:#aaa}
+@media(max-width:750px){
+header{padding:15px 5%;flex-wrap:wrap;gap:12px}
+nav{display:flex;flex-wrap:wrap;gap:12px}
+nav a{margin:0;font-size:12px}
+.home{flex-direction:column-reverse;text-align:center;padding-top:60px}
+.home h1{font-size:40px}
+.photo{width:190px;height:190px;font-size:55px}
+.grid{grid-template-columns:1fr}
+section{padding:65px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">NIKHIL.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+<div>
+<h3>Hello, I'm</h3>
+<h1>Nikhil <span>Kumar</span></h1>
+<h3>Aspiring Software Developer</h3>
+<p>I'm a Computer Science Engineering student passionate about Java, problem solving and web development. I love building useful projects and learning new technologies.</p>
+<a href="#projects" class="btn">Explore My Work</a>
+</div>
+<div class="photo">NK</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<h2 class="title">About <span>Me</span></h2>
+<p>I'm pursuing B.Tech in Computer Science Engineering from Technocrats Institute of Technology, Bhopal, affiliated with RGPV. My interests include software development, Java programming, DSA and frontend development. My goal is to become a skilled software developer.</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2 class="title">My <span>Skills</span></h2>
+<div class="grid">
+<div class="card"><h3>Java</h3><p>Core Java and OOP concepts.</p></div>
+<div class="card"><h3>HTML</h3><p>Building structured web pages.</p></div>
+<div class="card"><h3>CSS</h3><p>Responsive website designing.</p></div>
+<div class="card"><h3>JavaScript</h3><p>Interactive web applications.</p></div>
+<div class="card"><h3>DSA</h3><p>Logic building and problem solving.</p></div>
+<div class="card"><h3>Git & GitHub</h3><p>Version control and project hosting.</p></div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+<h2 class="title">My <span>Projects</span></h2>
+<div class="grid">
+<div class="card"><h3>AI Chatbot</h3><p>An interactive chatbot built using web technologies.</p></div>
+<div class="card"><h3>Myntra Clone</h3><p>An e-commerce frontend practice project.</p> 
+  <a href=" https://nikhil-max-ai.github.io/Myntra-clone/" target="_blank"
+  class="btn"> view project </a></div>
+<div class="card"><h3>Calculator</h3><p>A calculator for performing mathematical operations.</p>
+  <a href="https://nikhil-max-ai.github.io/Calculator/"
+  target="_blank"
+  class="btn">
+  View project
+  </a>
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+<h2 class="title">My <span>Education</span></h2>
+<div class="card">
+<h3>B.Tech – Computer Science Engineering</h3>
+<p>Technocrats Institute of Technology, Bhopal<br>RGPV University | CGPA: 7.32</p>
+<h3>Class 12th – BSEB</h3>
+<p>Percentage: 71%</p>
+<h3>Class 10th – CBSE</h3>
+<p>Percentage: 63%</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<h2 class="title">Contact <span>Me</span></h2>
+<p>Interested in working together? Let's connect!</p>
+<a href="mailto:YOUR_EMAIL@gmail.com" class="btn">Send Me an Email</a>
+<br><br>
+<a href="https://github.com/" class="btn">GitHub</a>
+<a href="https://linkedin.com/" class="btn">LinkedIn</a>
+</section>
+
+<footer>
+<p>© 2026 Nikhil Kumar | All Rights Reserved.</p>
+</footer>
+
+<script>
+console.log("Welcome to Nikhil's Portfolio!");
+</script>
+
+</body>
+</html>
+```
